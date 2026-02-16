@@ -1,0 +1,14 @@
+@import url("personal-drawing-2024.css");
+
+.art-panel {
+  display: flex;
+  justify-content: flex-start;
+}
+
+.portfolio-video {
+  width: min(100%, 560px);
+  max-height: 62vh;
+  height: auto;
+  display: block;
+  background: #000000;
+}
